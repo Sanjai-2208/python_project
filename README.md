@@ -1,4 +1,4 @@
-# 📊 E-Commerce Sales Analysis and Prediction System
+# 📊 E-Commerce Sales Analysis and Prediction System 
 
 ## 📌 Project Overview
 This project analyzes an e-commerce dataset to extract meaningful insights and build basic prediction models. It helps understand sales trends, customer behavior, and product performance using data analysis and machine learning.
